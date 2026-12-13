@@ -8,7 +8,7 @@ import Leads from './pages/Leads';
 import Outreach from './pages/Outreach';
 import DataSources from './pages/DataSources';
 import Suppression from './pages/Suppression';
-import Login from './pages/Login';
+import Login, { type AuthUser } from './pages/Login';
 import CommandPalette, { type Command } from './components/CommandPalette';
 
 export type TabId = 'dashboard' | 'find' | 'leads' | 'outreach' | 'sources' | 'suppression';
@@ -72,7 +72,7 @@ function Bell({ meta, go }: { meta: Meta; go: (id: TabId) => void }) {
 
 export default function App() {
   const [tab, setTab] = useState<TabId>(readHash());
-  const [session, setSession] = useState<{ auth_required: boolean; authenticated: boolean } | null>(null);
+  const [session, setSession] = useState<{ auth_required: boolean; authenticated: boolean; user?: AuthUser | null } | null>(null);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [toast, setToast] = useState<{ text: string; bad?: boolean } | null>(null);
   const [fatal, setFatal] = useState<string | null>(null);
@@ -101,7 +101,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    api<{ auth_required: boolean; authenticated: boolean }>('/session')
+    api<{ auth_required: boolean; authenticated: boolean; user?: AuthUser | null }>('/session')
       .then((s) => { setSession(s); if (s.authenticated) loadMeta(); })
       .catch((e) => setFatal(errorText(e)));
   }, [loadMeta]);
@@ -143,7 +143,7 @@ export default function App() {
   if (fatal && !meta) return <div className="content"><div className="banner bad">Could not reach the server: {fatal}</div></div>;
   if (!session) return null;
   if (session.auth_required && !session.authenticated) {
-    return <Login onDone={() => { setSession({ ...session, authenticated: true }); loadMeta(); }} />;
+    return <Login onDone={(user) => { setSession({ ...session, authenticated: true, user }); loadMeta(); }} />;
   }
   if (!meta) return null;
 
@@ -152,7 +152,7 @@ export default function App() {
     ...TABS.map((t) => ({ id: `go-${t.id}`, label: t.label, icon: t.icon, group: 'Go to', run: () => go(t.id) })),
     { id: 'new', label: 'Start a new buyer search', icon: 'find' as IconName, group: 'Actions', run: () => go('find') }
   ];
-  const initial = (meta.profile.sender_name || meta.profile.business_name || 'U').trim().charAt(0).toUpperCase();
+  const initial = (session.user?.name || meta.profile.sender_name || meta.profile.business_name || 'U').trim().charAt(0).toUpperCase();
 
   return (
     <div className="shell">
@@ -186,7 +186,7 @@ export default function App() {
           </form>
           <div className="spacer" />
           <Bell meta={meta} go={go} />
-          <span className="me" title={meta.profile.sender_name || meta.profile.business_name || ''}>{initial}</span>
+          <span className="me" title={session.user ? `${session.user.name} (${session.user.email})` : (meta.profile.sender_name || meta.profile.business_name || '')}>{initial}</span>
         </div>
         <main className="main" key={tab}>
           {tab === 'dashboard' && <Dashboard meta={meta} go={go} />}
