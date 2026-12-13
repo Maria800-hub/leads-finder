@@ -1,0 +1,626 @@
+{
+  "_note": "Regions and countries for Find Buyers. Edit freely. languages: first English-or-local business languages used to build search queries.",
+  "regions": [
+    {
+      "id": "gcc",
+      "label": "GCC (UAE, Saudi, Qatar, Kuwait, Oman, Bahrain)",
+      "countries": [
+        {
+          "code": "AE",
+          "name": "United Arab Emirates",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "SA",
+          "name": "Saudi Arabia",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "QA",
+          "name": "Qatar",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "KW",
+          "name": "Kuwait",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "OM",
+          "name": "Oman",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "BH",
+          "name": "Bahrain",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mena",
+      "label": "Middle East and North Africa",
+      "countries": [
+        {
+          "code": "EG",
+          "name": "Egypt",
+          "languages": [
+            "ar"
+          ]
+        },
+        {
+          "code": "JO",
+          "name": "Jordan",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "LB",
+          "name": "Lebanon",
+          "languages": [
+            "ar",
+            "fr"
+          ]
+        },
+        {
+          "code": "MA",
+          "name": "Morocco",
+          "languages": [
+            "fr",
+            "ar"
+          ]
+        },
+        {
+          "code": "TN",
+          "name": "Tunisia",
+          "languages": [
+            "fr",
+            "ar"
+          ]
+        },
+        {
+          "code": "DZ",
+          "name": "Algeria",
+          "languages": [
+            "fr",
+            "ar"
+          ]
+        },
+        {
+          "code": "IQ",
+          "name": "Iraq",
+          "languages": [
+            "ar"
+          ]
+        },
+        {
+          "code": "TR",
+          "name": "Turkey",
+          "languages": [
+            "tr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south_asia",
+      "label": "South Asia",
+      "countries": [
+        {
+          "code": "PK",
+          "name": "Pakistan",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "languages": [
+            "en",
+            "hi"
+          ]
+        },
+        {
+          "code": "BD",
+          "name": "Bangladesh",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "LK",
+          "name": "Sri Lanka",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "NP",
+          "name": "Nepal",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "southeast_asia",
+      "label": "Southeast Asia",
+      "countries": [
+        {
+          "code": "ID",
+          "name": "Indonesia",
+          "languages": [
+            "id"
+          ]
+        },
+        {
+          "code": "MY",
+          "name": "Malaysia",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "TH",
+          "name": "Thailand",
+          "languages": [
+            "th"
+          ]
+        },
+        {
+          "code": "VN",
+          "name": "Vietnam",
+          "languages": [
+            "vi"
+          ]
+        },
+        {
+          "code": "PH",
+          "name": "Philippines",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "SG",
+          "name": "Singapore",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "east_asia",
+      "label": "East Asia",
+      "countries": [
+        {
+          "code": "CN",
+          "name": "China",
+          "languages": [
+            "zh"
+          ]
+        },
+        {
+          "code": "JP",
+          "name": "Japan",
+          "languages": [
+            "ja"
+          ]
+        },
+        {
+          "code": "KR",
+          "name": "South Korea",
+          "languages": [
+            "ko"
+          ]
+        },
+        {
+          "code": "HK",
+          "name": "Hong Kong",
+          "languages": [
+            "zh",
+            "en"
+          ]
+        },
+        {
+          "code": "TW",
+          "name": "Taiwan",
+          "languages": [
+            "zh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "central_asia",
+      "label": "Central Asia",
+      "countries": [
+        {
+          "code": "KZ",
+          "name": "Kazakhstan",
+          "languages": [
+            "ru"
+          ]
+        },
+        {
+          "code": "UZ",
+          "name": "Uzbekistan",
+          "languages": [
+            "ru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "western_europe",
+      "label": "Western Europe",
+      "countries": [
+        {
+          "code": "DE",
+          "name": "Germany",
+          "languages": [
+            "de"
+          ]
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "languages": [
+            "fr"
+          ]
+        },
+        {
+          "code": "IT",
+          "name": "Italy",
+          "languages": [
+            "it"
+          ]
+        },
+        {
+          "code": "ES",
+          "name": "Spain",
+          "languages": [
+            "es"
+          ]
+        },
+        {
+          "code": "NL",
+          "name": "Netherlands",
+          "languages": [
+            "nl"
+          ]
+        },
+        {
+          "code": "BE",
+          "name": "Belgium",
+          "languages": [
+            "nl",
+            "fr"
+          ]
+        },
+        {
+          "code": "PT",
+          "name": "Portugal",
+          "languages": [
+            "pt"
+          ]
+        },
+        {
+          "code": "AT",
+          "name": "Austria",
+          "languages": [
+            "de"
+          ]
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "languages": [
+            "de",
+            "fr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eastern_europe",
+      "label": "Eastern Europe",
+      "countries": [
+        {
+          "code": "PL",
+          "name": "Poland",
+          "languages": [
+            "pl"
+          ]
+        },
+        {
+          "code": "RO",
+          "name": "Romania",
+          "languages": [
+            "ro"
+          ]
+        },
+        {
+          "code": "CZ",
+          "name": "Czechia",
+          "languages": [
+            "cs"
+          ]
+        },
+        {
+          "code": "HU",
+          "name": "Hungary",
+          "languages": [
+            "hu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk_ireland",
+      "label": "UK and Ireland",
+      "countries": [
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "IE",
+          "name": "Ireland",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "north_america",
+      "label": "North America",
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "languages": [
+            "en",
+            "fr"
+          ]
+        },
+        {
+          "code": "MX",
+          "name": "Mexico",
+          "languages": [
+            "es"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latin_america",
+      "label": "Latin America",
+      "countries": [
+        {
+          "code": "BR",
+          "name": "Brazil",
+          "languages": [
+            "pt"
+          ]
+        },
+        {
+          "code": "AR",
+          "name": "Argentina",
+          "languages": [
+            "es"
+          ]
+        },
+        {
+          "code": "CL",
+          "name": "Chile",
+          "languages": [
+            "es"
+          ]
+        },
+        {
+          "code": "CO",
+          "name": "Colombia",
+          "languages": [
+            "es"
+          ]
+        },
+        {
+          "code": "PE",
+          "name": "Peru",
+          "languages": [
+            "es"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sub_saharan_africa",
+      "label": "Sub-Saharan Africa",
+      "countries": [
+        {
+          "code": "NG",
+          "name": "Nigeria",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "KE",
+          "name": "Kenya",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "ZA",
+          "name": "South Africa",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "GH",
+          "name": "Ghana",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "TZ",
+          "name": "Tanzania",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceania",
+      "label": "Oceania",
+      "countries": [
+        {
+          "code": "AU",
+          "name": "Australia",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "NZ",
+          "name": "New Zealand",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worldwide",
+      "label": "Worldwide (12 major markets)",
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "languages": [
+            "de"
+          ]
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "languages": [
+            "fr"
+          ]
+        },
+        {
+          "code": "AE",
+          "name": "United Arab Emirates",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "SA",
+          "name": "Saudi Arabia",
+          "languages": [
+            "ar",
+            "en"
+          ]
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "languages": [
+            "en",
+            "hi"
+          ]
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "languages": [
+            "zh"
+          ]
+        },
+        {
+          "code": "BR",
+          "name": "Brazil",
+          "languages": [
+            "pt"
+          ]
+        },
+        {
+          "code": "MX",
+          "name": "Mexico",
+          "languages": [
+            "es"
+          ]
+        },
+        {
+          "code": "ZA",
+          "name": "South Africa",
+          "languages": [
+            "en"
+          ]
+        },
+        {
+          "code": "AU",
+          "name": "Australia",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    }
+  ]
+}
