@@ -1,11 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "installCommand": "npm install",
   "buildCommand": "npm run build:web",
   "outputDirectory": "web/dist",
   "functions": {
     "api/index.js": {
-      "includeFiles": ["src/schema.sql", "config/regions.json"],
+      "includeFiles": "{src/schema.sql,config/regions.json}",
       "maxDuration": 300
     }
   },
